@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn AI in 2027 — Full-Stack AI Engineer Roadmap</title>
+  <meta name="description" content="An interactive, open-source 2027 roadmap to becoming a Full-Stack AI Engineer: Python, visual math, PyTorch Transformers, multimodal APIs, hybrid RAG, MCP agents, evals, LoRA/GRPO distillation, and production LLMOps." />
+  <meta property="og:title" content="Learn AI in 2027 — Full-Stack AI Engineer Roadmap" />
+  <meta property="og:description" content="Interactive 8-phase curriculum with 41 checkable topics, 8 milestone projects, study-pace planner, and curated free resources." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- GitHub-inspired Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="repo-breadcrumb">
+        <a href="#top" class="brand-logo" aria-label="Learn AI 2027 Home">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="var(--bg-elevated)"/>
+            <path d="M16 44L28 20L38 36L48 18" stroke="var(--accent-blue)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="44" r="5" fill="#58a6ff"/>
+            <circle cx="28" cy="20" r="5" fill="#a371f7"/>
+            <circle cx="38" cy="36" r="5" fill="#f0883e"/>
+            <circle cx="48" cy="18" r="5.5" fill="#3fb950"/>
+          </svg>
+        </a>
+        <div class="repo-path">
+          <a href="https://github.com/smithakolan" target="_blank" rel="noopener" class="repo-owner">smithakolan</a>
+          <span class="repo-slash">/</span>
+          <a href="https://github.com/smithakolan/learn-ai-2027" target="_blank" rel="noopener" class="repo-name">learn-ai-2027</a>
+          <span class="repo-visibility">Public</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#graph">Map</a>
+        <a href="#roadmap">Curriculum</a>
+        <a href="#shifts">2027 Shifts</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="openExportBtn" class="btn btn-secondary btn-sm" title="Share or backup your progress">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M7.47 10.78a.75.75 0 0 0 1.06 0l3.75-3.75a.75.75 0 0 0-1.06-1.06L8.75 8.44V1.75a.75.75 0 0 0-1.5 0v6.69L4.78 5.97a.75.75 0 0 0-1.06 1.06l3.75 3.75ZM3.75 13a.75.75 0 0 0 0 1.5h8.5a.75.75 0 0 0 0-1.5h-8.5Z"/>
+          </svg>
+          <span>Share / Backup</span>
+        </button>
+        <button type="button" id="themeToggleBtn" class="btn btn-icon" aria-label="Toggle color theme" title="Switch dark/light theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.75.75 0 0 1-1.06-1.06l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm4.596-1.404a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"/>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"/>
+          </svg>
+        </button>
+        <a href="https://github.com/smithakolan/learn-ai-2027" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/>
+          </svg>
+          <span>Star on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Live Progress Dashboard -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-badges">
+          <span class="pill pill-accent">2027 EDITION</span>
+          <span class="pill">8 Phases • 41 Topics • 8 Milestones</span>
+          <span class="pill">Local Progress Auto-Save</span>
+        </div>
+
+        <h1 class="hero-title">
+          The Open-Source Roadmap to <span class="gradient-text">Learn AI in 2027</span>
+        </h1>
+        <p class="hero-subtitle">
+          A practical, engineering-first curriculum from async Python, visual math, and PyTorch Transformers to multimodal reasoning APIs, hybrid RAG, MCP tool agents, eval-driven development, LoRA/GRPO distillation, and production LLMOps.
+        </p>
+
+        <!-- Interactive Progress & Study Pace Dashboard -->
+        <div class="dashboard-card" aria-label="Your Learning Progress">
+          <div class="dashboard-top">
+            <div class="progress-overview">
+              <div class="progress-label-row">
+                <span class="progress-heading">Overall Roadmap Completion</span>
+                <span class="progress-percent" id="overallPercent">0%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallProgressBarWrap">
+                <div class="progress-fill" id="overallProgressFill" style="width: 0%"></div>
+              </div>
+              <div class="phase-mini-grid" id="phaseMiniGrid" aria-label="Phase completion matrix"></div>
+            </div>
+
+            <div class="pace-planner">
+              <div class="pace-header">
+                <label for="paceRange" class="pace-title">Weekly Study Pace</label>
+                <span class="pace-value"><strong id="paceHoursVal">10</strong> hrs / week</span>
+              </div>
+              <input type="range" id="paceRange" min="4" max="30" step="1" value="10" />
+              <div class="pace-projection">
+                <div>
+                  <span class="proj-label">Remaining Effort</span>
+                  <strong id="remainingHoursVal">380 hrs</strong>
+                </div>
+                <div>
+                  <span class="proj-label">Target Finish</span>
+                  <strong id="targetDateVal">—</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-stats">
+            <div class="stat-box">
+              <span class="stat-num" id="topicsDoneStat">0 / 41</span>
+              <span class="stat-caption">Topics Mastered</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" id="milestonesDoneStat">0 / 8</span>
+              <span class="stat-caption">Milestones Shipped</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" id="coreDoneStat">0 / 34</span>
+              <span class="stat-caption">Core Skills Completed</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" id="currentFocusStat">Phase 01</span>
+              <span class="stat-caption">Next Recommended Focus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Dependency Architecture Map -->
+    <section id="graph" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">ARCHITECTURE OF THE CURRICULUM</span>
+            <h2>Interactive Phase Dependency Map</h2>
+          </div>
+          <p class="section-desc">Click any phase node to jump directly to its checklist, milestone spec, and resources.</p>
+        </div>
+
+        <div class="dependency-map" id="dependencyMap" role="navigation" aria-label="Roadmap phase dependency diagram">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Toolbar & 8-Phase Interactive Roadmap -->
+    <section id="roadmap" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">STEP-BY-STEP CHECKLIST</span>
+            <h2>Full-Stack AI Engineer Curriculum (2027)</h2>
+          </div>
+          <div class="expand-controls">
+            <button type="button" id="expandAllBtn" class="btn btn-secondary btn-sm">Expand All</button>
+            <button type="button" id="collapseAllBtn" class="btn btn-secondary btn-sm">Collapse All</button>
+          </div>
+        </div>
+
+        <!-- Sticky Search & Filter Bar -->
+        <div class="toolbar" role="search">
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"/>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Filter topics, skills, tools, or projects (press / to focus)..."
+              autocomplete="off"
+            />
+            <kbd class="search-kbd" id="searchKbd">/</kbd>
+          </div>
+
+          <div class="filter-groups">
+            <div class="pill-group" role="group" aria-label="Filter by completion status" id="statusFilterGroup">
+              <button type="button" class="filter-pill active" data-status="all">All</button>
+              <button type="button" class="filter-pill" data-status="todo">To Learn</button>
+              <button type="button" class="filter-pill" data-status="done">Completed</button>
+            </div>
+
+            <div class="pill-group" role="group" aria-label="Filter by priority" id="priorityFilterGroup">
+              <button type="button" class="filter-pill active" data-priority="all">All Tiers</button>
+              <button type="button" class="filter-pill" data-priority="core">Core</button>
+              <button type="button" class="filter-pill" data-priority="recommended">Recommended</button>
+              <button type="button" class="filter-pill" data-priority="advanced">Advanced</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="activeFilterBanner" class="active-filter-banner hidden">
+          <span id="activeFilterText"></span>
+          <button type="button" id="clearFiltersBtn" class="btn-link">Reset filters</button>
+        </div>
+
+        <!-- Phases Timeline Container -->
+        <div class="phases-timeline" id="phasesContainer">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- What Changed in 2027 Paradigm Shifts -->
+    <section id="shifts" class="section-block alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">DON'T STUDY AN OUTDATED 2024 SYLLABUS</span>
+            <h2>What Changed for AI Engineers in 2027</h2>
+          </div>
+          <p class="section-desc">How day-to-day AI engineering evolved from early prompt wrappers to disciplined systems engineering.</p>
+        </div>
+
+        <div class="shifts-grid" id="shiftsGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2027 Reference Tech Stack -->
+    <section id="stack" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">PRODUCTION TOOLING</span>
+            <h2>The 2027 AI Engineer Reference Stack</h2>
+          </div>
+          <p class="section-desc">Click any tool below to filter where it appears in the roadmap.</p>
+        </div>
+
+        <div class="stack-grid" id="stackGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-block alt-bg">
+      <div class="container narrow-container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">COMMON QUESTIONS</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>smithakolan/learn-ai-2027</strong>
+        <p>Open-source 2027 AI Engineering Roadmap. MIT Licensed. Contributions, resource PRs, and issue discussions welcome.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/smithakolan/learn-ai-2027" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/smithakolan/learn-ai-2027/issues" target="_blank" rel="noopener">Suggest a Resource</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Share / Export / Import Modal -->
+  <div class="modal-backdrop hidden" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="exportModalTitle">Share Progress & Backup Data</h3>
+        <button type="button" id="closeExportBtn" class="btn btn-icon" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <label class="modal-label" for="markdownShareBox">GitHub Profile / Study Log Markdown Snippet</label>
+        <textarea id="markdownShareBox" rows="8" readonly></textarea>
+        <div class="modal-row">
+          <button type="button" id="copyMarkdownBtn" class="btn btn-primary btn-sm">Copy Markdown Badge & Log</button>
+          <span id="copyFeedback" class="copy-feedback"></span>
+        </div>
+
+        <hr class="modal-divider" />
+
+        <div class="modal-backup-actions">
+          <div>
+            <strong>Local Backup (JSON)</strong>
+            <p class="muted-sm">Export your checked topics and milestones or restore them on another device.</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="downloadJsonBtn" class="btn btn-secondary btn-sm">Download JSON</button>
+            <label class="btn btn-secondary btn-sm file-btn">
+              Import JSON
+              <input type="file" id="importJsonInput" accept="application/json" hidden />
+            </label>
+            <button type="button" id="resetProgressBtn" class="btn btn-danger btn-sm">Reset All</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/roadmap.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
